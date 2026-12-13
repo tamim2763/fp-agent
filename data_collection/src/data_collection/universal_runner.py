@@ -6,7 +6,7 @@ import os
 from pathlib import Path
 import time
 
-from browser_use import Agent, ChatOpenAI, ChatAnthropic
+from browser_use import Agent, ChatOpenAI, ChatAnthropic, ChatGoogle
 from dotenv import load_dotenv
 from skyvern import Skyvern
 from skyvern.client import SkyvernEnvironment
@@ -129,6 +129,8 @@ class BrowserUseTaskRunner(TaskRunner):
         "computer-use-preview": ChatOpenAI,
         "claude-3.5-sonnet": ChatAnthropic,
         "claude-sonnet-4-0": ChatAnthropic,
+        "gemini-3.8-flash": ChatGoogle,
+        "gemini-3.5-flash-lite": ChatGoogle,
     }
 
     def __init__(

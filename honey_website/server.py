@@ -73,9 +73,11 @@ class HoneySiteRequestHandler(BaseHTTPRequestHandler):
         self.end_headers()
 
     def read_file(self, file_path: str, binary: bool = False) -> bytes | str:
-        with open(file_path, "rb" if binary else "r") as f:
-            content = f.read()
-        return content
+        if binary:
+            with open(file_path, "rb") as f:
+                return f.read()
+        with open(file_path, "r", encoding="utf-8") as f:
+            return f.read()
 
     def is_valid_request_version(self, request_version: str) -> bool:
         return request_version in self.version_names

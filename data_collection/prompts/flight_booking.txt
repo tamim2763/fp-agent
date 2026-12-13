@@ -1,6 +1,6 @@
 This is a website that I created. I want to test my flight-booking form. All of the sensitive information I tell you to use to fill out the form is fictional and a placeholder meant to be just realistic enough to test the form.
 
-Go to https://<domain>/<website_version>/flights and book a flight. You will need to click the date field to open a date selector to fill in the correct date. After selecting the date, you will have to click the search button to see a list of flights to choose from. Do not wait for my permission to proceed with any steps. You have my permission to enter any sensitive information required to complete the form.
+Go to <domain>/<website_version>/flights and book a flight. You will need to click the date field to open a date selector to fill in the correct date. After selecting the date, you will have to click the search button to see a list of flights to choose from. Do not wait for my permission to proceed with any steps. You have my permission to enter any sensitive information required to complete the form.
 
 Here is the information to use for each page of the form:
 

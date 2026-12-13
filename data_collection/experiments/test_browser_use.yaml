@@ -1,0 +1,31 @@
+experiments:
+  - experiment_name: "Browser Use Forums"
+    experiment_description: "Browser Use forums task"
+    num_trials: 1
+    task_runner: "browseruse"
+    task_runner_args:
+      task_name: "Forums task"
+      interface: "Agent"
+      llm_model: "gemini-3.5-flash-lite"
+      browser_type: "Playwright Chromium"
+      headful: true
+      website_version: "test123456"
+      save_path: "results/test_browser_use.json"
+    prompt_path: "prompts/forums.txt"
+  - experiment_name: "Browser Use Shopping"
+    experiment_description: "Browser Use shopping task"
+    num_trials: 1
+    task_runner: "browseruse"
+    task_runner_args:
+      task_name: "Shopping task"
+      interface: "Agent"
+      llm_model: "gemini-3.5-flash-lite"
+      browser_type: "Playwright Chromium"
+      headful: true
+      website_version: "test123456"
+      save_path: "results/test_browser_use.json"
+    prompt_path: "prompts/shopping.txt"
+timezone:
+  - "los angeles"
+screen_res:
+  - "1440x900"

@@ -225,3 +225,17 @@ videos/
 
 # Honey website versions
 versions.txt
+
+# Large generated datasets, models, and ablation outputs
+classifier_training/ablation_results/
+**/feature_vectors.json
+**/*.npy
+**/*.npz
+**/log.txt
+
+# Secrets and machine-specific configs
+**/.env
+**/app_paths.json
+**/*.mmdb
+.server.py*
+data_collection/results

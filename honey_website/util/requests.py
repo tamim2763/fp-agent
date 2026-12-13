@@ -38,11 +38,16 @@ class Request:
         """
         headers_list = req_headers.split("\n")
 
+        ip_idx = None
+        ip_val = None
         for idx, header_key_val in enumerate(headers_list):
             if self.IP_HEADER in header_key_val:
                 ip_idx = idx
                 ip_val = header_key_val.split(self.HEADER_DELIMITER)[1]
                 break
+
+        if ip_val is None:
+            return req_headers
 
         headers_list[ip_idx] = (
             self.IP_HEADER + self.HEADER_DELIMITER + self.hash_ip(ip_val)

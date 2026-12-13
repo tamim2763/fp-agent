@@ -18,7 +18,7 @@ def init_pool(minconn: int = 1, maxconn: int = 5):
             minconn=minconn,
             maxconn=maxconn,
             dsn=db_url,
-            sslmode="require",
+            sslmode="prefer",
         )
 
 

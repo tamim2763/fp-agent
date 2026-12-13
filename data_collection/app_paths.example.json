@@ -1,0 +1,4 @@
+{
+  "chrome": "PATH_TO_YOUR_CHROME_BROWSER",
+  "comet": "PATH_TO_YOUR_COMET_BROWSER"
+}

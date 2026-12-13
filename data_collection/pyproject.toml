@@ -3,7 +3,7 @@ name = "data_collection"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
-requires-python = ">=3.13"
+requires-python = ">=3.12"
 dependencies = [
     "browser-use==0.9.2",
     "dotenv>=0.9.9",
@@ -21,6 +21,7 @@ dependencies = [
 ]
 
 [tool.uv]
+build-constraint-dependencies = ["setuptools<81"]
 override-dependencies = [
     "pillow>=11.2.1",
     "anthropic>=0.68.1",

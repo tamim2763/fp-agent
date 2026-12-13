@@ -19,7 +19,7 @@ WEBSITE_DOMAIN = os.getenv("WEBSITE_DOMAIN")
 SYSTEM_NAME = platform.system()
 if SYSTEM_NAME == "Windows":
     # Read paths to app installations from app_paths.json
-    with open("data_collection/app_paths.json", "r") as f:
+    with open("app_paths.json", "r") as f:
         paths = json.load(f)
 
 
